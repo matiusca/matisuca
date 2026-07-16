@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matiusca | Accesorios de Arcilla Polimérica</title>
+
+    <meta name="description"
+        content="Aros hechos a mano en arcilla polimérica. Diseños únicos, delicados y exclusivos. Hecho a mano en Valdivia, Chile.">
+
+    <meta name="keywords"
+        content="aros, arcilla polimérica, accesorios, joyas, hechos a mano, Valdivia, Chile">
+
+    <meta name="author" content="Matiusca">
+
+    <link rel="icon" href="img/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="img/logo.png" alt="Matiusca">
+
+            </div>
+
+            <ul class="menu">
+
+                <li><a href="#inicio">Inicio</a></li>
+
+                <li><a href="#catalogo">Catálogo</a></li>
+
+                <li><a href="#nosotros">Nosotros</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-text">
+
+            <h1>Matiusca</h1>
+
+            <h2>Accesorios de Arcilla Polimérica</h2>
+
+            <p>
+                Diseños únicos, elaborados completamente a mano en Valdivia.
+                Cada pieza está creada con dedicación para acompañarte en cada
+                momento especial.
+            </p>
+
+            <a href="#catalogo" class="btn">
+                Ver Catálogo
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CATEGORÍAS -->
+    <!-- ========================= -->
+
+    <section class="categorias">
+
+        <h2>Colecciones</h2>
+
+        <div class="categoria-grid">
+
+            <button class="filtro activo" data-categoria="Todos">
+                Todos
+            </button>
+
+            <button class="filtro" data-categoria="Flores">
+                Flores
+            </button>
+
+            <button class="filtro" data-categoria="Hojas">
+                Hojas
+            </button>
+
+            <button class="filtro" data-categoria="Dorados">
+                Dorados
+            </button>
+
+            <button class="filtro" data-categoria="Especial">
+                Especial
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CATÁLOGO -->
+    <!-- ========================= -->
+
+    <section id="catalogo">
+
+        <div class="titulo">
+
+            <h2>Catálogo de Aros</h2>
+
+            <p>
+                Selecciona tu favorito y consúltalo directamente por WhatsApp.
+            </p>
+
+        </div>
+
+        <div id="productos" class="productos-grid">
+
+            <!-- Productos cargados desde productos.js -->
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- NOSOTROS -->
+    <!-- ========================= -->
+
+    <section id="nosotros" class="nosotros">
+
+        <div class="contenedor">
+
+            <h2>Hecho a Mano</h2>
+
+            <p>
+
+                Matiusca nace con la inspiración de crear accesorios únicos,
+                livianos y llenos de color.
+
+            </p>
+
+            <p>
+
+                Cada aro es modelado completamente a mano utilizando arcilla
+                polimérica de alta calidad.
+
+            </p>
+
+            <p>
+
+                Diseñados y elaborados en Valdivia, Chile.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- INSTAGRAM -->
+    <!-- ========================= -->
+
+    <section class="instagram">
+
+        <h2>Síguenos</h2>
+
+        <a target="_blank"
+            href="https://instagram.com/matiuscacl">
+
+            <i class="fab fa-instagram"></i>
+
+            @matiuscacl
+
+        </a>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CONTACTO -->
+    <!-- ========================= -->
+
+    <section id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p>
+
+            ¿Quieres consultar disponibilidad o realizar un pedido?
+
+        </p>
+
+        <a class="btn"
+            target="_blank"
+            href="https://wa.me/56971968408">
+
+            <i class="fab fa-whatsapp"></i>
+
+            Escribir por WhatsApp
+
+        </a>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Matiusca · Accesorios de Arcilla Polimérica
+
+        </p>
+
+        <p>
+
+            Hecho a mano en Valdivia 🇨🇱
+
+        </p>
+
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+
+    <a href="https://wa.me/56971968408"
+        class="whatsapp"
+        target="_blank">
+
+        <i class="fab fa-whatsapp"></i>
+
+    </a>
+
+    <!-- JavaScript -->
+
+    <script src="js/productos.js"></script>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
