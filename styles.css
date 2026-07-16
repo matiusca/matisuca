@@ -1,0 +1,855 @@
+/* ==========================================================
+   MATIUSCA
+   Accesorios de Arcilla Polimérica
+   styles.css - Parte 1
+========================================================== */
+
+/* ==========================
+   VARIABLES
+========================== */
+
+:root {
+
+    --verde: #355c4d;
+    --verde-claro: #4e7a68;
+
+    --beige: #f7f2eb;
+    --beige-oscuro: #efe4d6;
+
+    --blanco: #ffffff;
+    --gris: #666666;
+    --gris-claro: #999999;
+
+    --texto: #2d2d2d;
+
+    --dorado: #b68a4c;
+
+    --sombra: 0 8px 30px rgba(0,0,0,.08);
+
+    --radio: 14px;
+
+    --transicion: .35s;
+
+}
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--beige);
+
+    color:var(--texto);
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+   TIPOGRAFÍA
+========================== */
+
+h1,h2,h3{
+
+    font-family:'Playfair Display',serif;
+
+    font-weight:700;
+
+}
+
+h1{
+
+    font-size:4rem;
+
+    color:var(--verde);
+
+}
+
+h2{
+
+    font-size:2.2rem;
+
+    color:var(--verde);
+
+    margin-bottom:15px;
+
+}
+
+p{
+
+    color:var(--gris);
+
+    font-size:1rem;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+
+    width:100%;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    background:white;
+
+    z-index:1000;
+
+    box-shadow:var(--sombra);
+
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 40px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo img{
+
+    height:70px;
+
+}
+
+.menu{
+
+    display:flex;
+
+    gap:35px;
+
+    list-style:none;
+
+}
+
+.menu a{
+
+    color:var(--verde);
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    color:var(--dorado);
+
+}
+
+/* ==========================
+   BOTÓN
+========================== */
+
+.btn{
+
+    display:inline-block;
+
+    background:var(--verde);
+
+    color:white;
+
+    padding:15px 32px;
+
+    border-radius:40px;
+
+    margin-top:25px;
+
+    transition:var(--transicion);
+
+    font-weight:600;
+
+}
+
+.btn:hover{
+
+    background:var(--dorado);
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:120px 60px 80px;
+
+    background:linear-gradient(
+        rgba(255,255,255,.78),
+        rgba(255,255,255,.78)
+    ),
+    url("../img/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.hero-text{
+
+    max-width:650px;
+
+    text-align:center;
+
+}
+
+.hero h2{
+
+    font-size:1.5rem;
+
+    color:var(--dorado);
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:1.1rem;
+
+}
+
+/* ==========================
+   CATEGORÍAS
+========================== */
+
+.categorias{
+
+    padding:80px 20px 40px;
+
+    text-align:center;
+
+}
+
+.categoria-grid{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.filtro{
+
+    background:white;
+
+    border:none;
+
+    border-radius:30px;
+
+    padding:12px 26px;
+
+    cursor:pointer;
+
+    font-size:.95rem;
+
+    color:var(--verde);
+
+    box-shadow:var(--sombra);
+
+    transition:.3s;
+
+}
+
+.filtro:hover{
+
+    background:var(--verde);
+
+    color:white;
+
+}
+
+.filtro.activo{
+
+    background:var(--verde);
+
+    color:white;
+
+}
+
+/* ==========================
+   TÍTULOS DE SECCIÓN
+========================== */
+
+.titulo{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.titulo p{
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+/* ==========================
+   CONTENEDOR GENERAL
+========================== */
+
+.contenedor{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ==========================================================
+   MATIUSCA
+   styles.css - Parte 2
+========================================================== */
+
+
+/* ==========================
+   CATÁLOGO
+========================== */
+
+#catalogo{
+    padding:80px 40px;
+}
+
+.productos-grid{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:35px;
+
+}
+
+/* ==========================
+   TARJETA PRODUCTO
+========================== */
+
+.producto{
+
+    background:var(--blanco);
+
+    border-radius:var(--radio);
+
+    overflow:hidden;
+
+    box-shadow:var(--sombra);
+
+    transition:.35s;
+
+}
+
+.producto:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.12);
+
+}
+
+.producto img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+.producto-info{
+
+    padding:22px;
+
+}
+
+.producto h3{
+
+    color:var(--verde);
+
+    margin-bottom:10px;
+
+    font-size:1.35rem;
+
+}
+
+.producto p{
+
+    margin-bottom:18px;
+
+}
+
+.precio{
+
+    color:var(--dorado);
+
+    font-size:1.4rem;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.producto .btn{
+
+    width:100%;
+
+    text-align:center;
+
+    margin-top:0;
+
+}
+
+
+/* ==========================
+   NOSOTROS
+========================== */
+
+.nosotros{
+
+    background:white;
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.nosotros p{
+
+    max-width:800px;
+
+    margin:18px auto;
+
+}
+
+
+/* ==========================
+   INSTAGRAM
+========================== */
+
+.instagram{
+
+    padding:80px 20px;
+
+    background:var(--beige-oscuro);
+
+    text-align:center;
+
+}
+
+.instagram a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-top:25px;
+
+    color:var(--verde);
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+}
+
+.instagram a:hover{
+
+    color:var(--dorado);
+
+}
+
+.instagram i{
+
+    font-size:2rem;
+
+}
+
+
+/* ==========================
+   CONTACTO
+========================== */
+
+#contacto{
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+#contacto p{
+
+    margin-bottom:30px;
+
+}
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:var(--verde);
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px 20px;
+
+}
+
+footer p{
+
+    color:white;
+
+    margin:8px 0;
+
+}
+
+
+/* ==========================
+   BOTÓN WHATSAPP
+========================== */
+
+.whatsapp{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    background:#25D366;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:34px;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+/* ==========================
+   ANIMACIONES
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero-text{
+
+    animation:fadeUp .9s ease;
+
+}
+
+.producto{
+
+    animation:fadeUp .8s ease;
+
+}
+
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--verde);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--verde-claro);
+
+}
+
+
+/* ==========================
+   RESPONSIVE TABLET
+========================== */
+
+@media(max-width:900px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        padding:20px;
+
+    }
+
+    .menu{
+
+        gap:18px;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    h1{
+
+        font-size:3rem;
+
+    }
+
+    .hero{
+
+        padding:160px 30px 90px;
+
+    }
+
+}
+
+
+/* ==========================
+   RESPONSIVE CELULAR
+========================== */
+
+@media(max-width:600px){
+
+    h1{
+
+        font-size:2.3rem;
+
+    }
+
+    h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero{
+
+        padding:140px 20px 70px;
+
+    }
+
+    .productos-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .producto img{
+
+        height:280px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .menu{
+
+        gap:12px;
+
+        font-size:.95rem;
+
+    }
+
+    .logo img{
+
+        height:60px;
+
+    }
+
+    .whatsapp{
+
+        width:58px;
+
+        height:58px;
+
+        font-size:30px;
+
+        right:18px;
+
+        bottom:18px;
+
+    }
+
+}
+
+
+/* ==========================
+   EFECTOS
+========================== */
+
+html{
+
+    scroll-padding-top:90px;
+
+}
+
+section{
+
+    scroll-margin-top:90px;
+
+}
+
+img{
+
+    user-select:none;
+
+}
+
+button{
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+::selection{
+
+    background:var(--verde);
+
+    color:white;
+
+}
